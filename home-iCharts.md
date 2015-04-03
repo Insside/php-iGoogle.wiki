@@ -30,7 +30,7 @@ echo($ic->gauge($datos,array('title' =>$title,'height'=>200,'width'=>1000)));
 ```
 
 ***
-**Ejemplo #2**: Columnas múltiples, el primer elemento de la matriz determina los periodos o agrupaciones.
+**Ejemplo #2**: Columnas múltiples, el primer elemento de la matriz determina los periodos o agrupaciones. Este ejemplo tambien ilustra la utilizacion directa de la clase sin ningun instanciamiento mediante variables.
 ```php
 <?php
 require_once("../../iCharts.class.php");
@@ -62,11 +62,11 @@ $febrero = array(
 $titulo="Comparativa Meses";
 $periodos = array($diciembre,$enero, $febrero);
 $parametros = array('title' =>$titulo, 'height' => 600, 'width' => 900);
-echo iCharts::line($periodos, $parametros);
-echo iCharts::column($periodos, $parametros);
-echo iCharts::bar($periodos, $parametros);
-echo iCharts::area($periodos, $parametros);
-echo iCharts::bubble($periodos, $parametros);
+echo(iCharts::line($periodos, $parametros));
+echo(iCharts::column($periodos, $parametros));
+echo(iCharts::bar($periodos, $parametros));
+echo(iCharts::area($periodos, $parametros));
+echo(iCharts::bubble($periodos, $parametros));
 ?>
 ```
 
