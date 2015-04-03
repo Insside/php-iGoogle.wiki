@@ -1,0 +1,1 @@
+Insside - iGoogle is licensed under the Creative Commons Attribution 3.0 License, and code samples are licensed under the Apache 2.0 License.
