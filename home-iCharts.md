@@ -69,4 +69,42 @@ echo(iCharts::area($periodos, $parametros));
 echo(iCharts::bubble($periodos, $parametros));
 ?>
 ```
-
+***
+**Ejemplo #3**: Línea de la columna + tabla combinada, perfecto para comparar 2 datos diferentes en la misma escala.
+```php
+$os_example = array(
+    array(
+        'date' => '2011-10',
+        'WinXP' => '37.91',
+        'IE9' => '9.58',
+    ),
+    array(
+        'date' => '2011-11',
+        'WinXP' => '36.44',
+        'IE9' => '10.13',
+    ),
+    array(
+        'date' => '2011-12',
+        'WinXP' => '34.78',
+        'IE9' => '10.74',
+    ),
+    array(
+        'date' => '2012-01',
+        'WinXP' => '34.04',
+        'IE9' => '11.44',
+    ),
+    array(
+        'date' => '2012-02',
+        'WinXP' => '34.04',
+        'IE9' => '12.08',
+    ),
+    array(
+        'date' => '2012-03',
+        'WinXP' => '33.49',
+        'IE9' => '14.53',
+    ),
+);
+$series='{0:{targetAxisIndex:1,type: "line", visibleInLegend: true}}';
+$parametros=array('title' => 'WinXP VS IE9', 'height' => 600, 'width' => 600,'series' =>$series)
+echo(iCharts::area($os_example,$parametros));
+```
