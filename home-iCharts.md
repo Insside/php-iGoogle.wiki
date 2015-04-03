@@ -29,5 +29,44 @@ echo($ic->gauge($datos,array('title' =>$title,'height'=>200,'width'=>1000)));
 ?>
 
 
+***
+**Ejemplo #2**: Columnas múltiples, el primer elemento de la matriz determina los periodos o agrupaciones.
+```php
+<?php
+require_once("../../iCharts.class.php");
+$diciembre = array(
+    'fecha' => 'Diciembre 2014', 
+    'IE'=> '8.0',
+    'Chrome'=> '61.6',
+    'Firefox'=> '23.6', 
+    'Opera'=> '1.6', 
+    'Safari'=> '3.7'
+ );
+
+$enero = array(
+    'fecha' => 'Enero 2015', 
+    'IE'=> '8.0',
+    'Chrome'=> '61.9',
+    'Firefox'=> '23.4', 
+    'Opera'=> '3.9', 
+    'Safari'=> '1.5'
+ );
+$febrero = array(
+    'fecha' => 'Febrero 2015', 
+    'IE'=> '7.8',
+    'Chrome'=>'62.5',
+    'Firefox'=> '22.9', 
+    'Opera'=> '3.9', 
+    'Other'=> '1.5'
+ );
+$titulo="Comparativa Meses";
+$periodos = array($diciembre,$enero, $febrero);
+$parametros = array('title' =>$titulo, 'height' => 600, 'width' => 900);
+echo iCharts::line($periodos, $parametros);
+echo iCharts::column($periodos, $parametros);
+echo iCharts::bar($periodos, $parametros);
+echo iCharts::area($periodos, $parametros);
+echo iCharts::bubble($periodos, $parametros);
+?>
 
 
