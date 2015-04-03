@@ -5,16 +5,24 @@ gráficos estadísticos. Actualmente soporta la incrustación de gráficos de ti
 área, línea, barras, burbujas, marcadores geográficos y caída libre entre otros.
 
 ```php
-$navegadores = array(
-    array('Navegador' => 'IE','%' => '34.81',),
-    array('Navegador' => 'Chrome','%' => '30.81',),
-    array('Navegador' => 'Firefox','%' => '24.98',),
-    array('Navegador' => 'Opera','%' => '1.78',),
-    array('Navegador' => 'Other','%' => '6.72',
+<?php
+$datos= array(
+    array('Navegador' => 'IE','%' => '8.0',),
+    array('Navegador' => 'Chrome','%' => '62.5',),
+    array('Navegador' => 'Firefox','%' => '22.9',),
+    array('Navegador' => 'Opera','%' => '3.9',),
+    array('Navegador' => 'Other','%' => '1.5',
     ),
 );
 
+$title="Browser Statistics, February 2015";
+$parametros=array('title'=>$title,'height'=>600,'width'=>800);
 $ic=new iCharts();
-echo($ic->pie($navegadores, array('title' => 'Navegadores', 'height' => 600, 'width' => 800)));
-echo($ic->bar($navegadores, array('title' => 'Navegadores', 'height' => 600, 'width' => 800)));
-echo($ic->gauge($navegadores, array('title' => 'Navegadores', 'height' => 200, 'width' => 1000)));
+echo($ic->pie($datos,$parametros));
+echo($ic->bar($datos,$parametros));
+echo($ic->gauge($datos,array('title' =>$title,'height'=>200,'width'=>1000)));
+?>
+
+
+
+
