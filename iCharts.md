@@ -74,7 +74,7 @@ echo(iCharts::bubble($periodos, $parametros));
 ```php
 <?php
 require_once("../../iCharts.class.php");
-$os_example = array(
+$datos = array(
     array(
         'date' => '2011-10',
         'WinXP' => '37.91',
@@ -106,9 +106,9 @@ $os_example = array(
         'IE9' => '14.53',
     ),
 );
-$titulo='WinXP VS IE9';
+$title='WinXP VS IE9';
 $series='{0:{targetAxisIndex:1,type:"line",visibleInLegend:true}}';
-$parametros=array('title'=>$titulo,'height'=>600,'width'=>600,'series'=>$series)
-echo(iCharts::area($os_example,$parametros));
+$options=array('title'=>$title,'height'=>600,'width'=>600,'series'=>$series);
+echo(iCharts::area($datos,$options));
 ?>
 ```
