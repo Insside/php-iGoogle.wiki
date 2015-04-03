@@ -27,7 +27,7 @@ echo($ic->pie($datos,$parametros));
 echo($ic->bar($datos,$parametros));
 echo($ic->gauge($datos,array('title' =>$title,'height'=>200,'width'=>1000)));
 ?>
-
+```
 
 ***
 **Ejemplo #2**: Columnas múltiples, el primer elemento de la matriz determina los periodos o agrupaciones.
@@ -68,5 +68,5 @@ echo iCharts::bar($periodos, $parametros);
 echo iCharts::area($periodos, $parametros);
 echo iCharts::bubble($periodos, $parametros);
 ?>
-
+```
 
