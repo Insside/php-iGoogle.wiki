@@ -7,7 +7,7 @@ gráficos estadísticos. Actualmente soporta la incrustación de gráficos de ti
 Los ejemplos de utilización estan contenidos en el directorio iGoogle/demostraciones/icharts
 
 ***
-Ejemplo: Este ejemplo genera una demostración simple de la utilizacion del iCharts, creando 3 tipos de graficos a partir de un arreglo sencillo de datos.
+**Ejemplo #1**: Este ejemplo genera una demostración simple de la utilizacion del iCharts, creando 3 tipos de graficos a partir de un arreglo sencillo de datos.
 ```php
 <?php
 require_once("../../iCharts.class.php");
