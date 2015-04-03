@@ -104,7 +104,8 @@ $os_example = array(
         'IE9' => '14.53',
     ),
 );
-$series='{0:{targetAxisIndex:1,type: "line", visibleInLegend: true}}';
-$parametros=array('title' => 'WinXP VS IE9', 'height' => 600, 'width' => 600,'series' =>$series)
+$titulo='WinXP VS IE9';
+$series='{0:{targetAxisIndex:1,type:"line",visibleInLegend:true}}';
+$parametros=array('title'=>$titulo,'height'=>600,'width'=>600,'series'=>$series)
 echo(iCharts::area($os_example,$parametros));
 ```
