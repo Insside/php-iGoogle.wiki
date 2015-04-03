@@ -4,6 +4,7 @@ HTML y JavaScript para realizar llamadas a la API de Google Charts para mostrar 
 gráficos estadísticos. Actualmente soporta la incrustación de gráficos de tipo pastel, columna, 
 área, línea, barras, burbujas, marcadores geográficos y caída libre entre otros.
 
+```php
 $navegadores = array(
     array('Navegador' => 'IE','%' => '34.81',),
     array('Navegador' => 'Chrome','%' => '30.81',),
